@@ -1,0 +1,7 @@
+source	what	held_here	sha256_file
+owner hand-over table	one row per outlet: stories, read, on_page, one_click, code_only, nowhere, not_read, bar_label, where, author_page, note, source; every number taken by the owner's script from the owner's checked slice (three independent reads)	record/owner_disclosure_by_outlet.tsv	record/SOURCE.sha256
+owner README	what a story is, what counts, the reconciliation with an earlier tally, what cuts against, safe words for title, axis and the line under the chart	record/owner_README.md	record/SOURCE.sha256
+owner reconciliation	the owner's line-by-line comparison with an earlier unchecked tally (not drawn)	record/owner_reconcile.tsv	MANIFEST.tsv
+owner reply	the owner's checked figures and what cuts against (point 2); the source of "Euractiv (86 stories)"; held with the desk, not published (it carries internal paths)	not in this entry	-
+owner's independent check	the reader's verdict: every count and label equal; four wording corrections, made in the owner README	record/owner_independent_check.md	MANIFEST.tsv
+owner's corrections to the card	nine corrections by the owner's independent reader of the card: the headline, the box label, TIME's caution, the NBC News line, Platformer's line and others; held with the desk, not published (it carries internal paths)	not in this entry; the words used are in record/words.json	-

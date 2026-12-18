@@ -1,0 +1,136 @@
+version	element	row	text_or_mark	bound_to
+A figure.png	kicker		TARBELL FELLOWS' STORIES / BY NEWSROOM / LATE 2026	record/words.json:kicker
+A figure.png	title		As story pages stood in late 2026, none of 358 TIME stories by Tarbell fellows named Tarbell where a reader sees it; at The Verge, 207 of 410 did.	record/words.json:headline (the owner's reader's words; numbers: owner table, TIME read/on_page, The Verge on_page/read)
+A figure.png	box_num		0	record/owner_disclosure_by_outlet.tsv: outlet=TIME, on_page / read
+A figure.png	box_of		of 358	record/owner_disclosure_by_outlet.tsv: outlet=TIME, on_page / read
+A figure.png	box_label		TIME stories naming Tarbell where a reader sees it	record/words.json:box_label
+A figure.png	sub		Share of Tarbell fellows' stories that name Tarbell where a reader sees it, by newsroom	record/words.json:title (the owner README's title)
+A figure.png	name	0	Scientific American	record/owner_disclosure_by_outlet.tsv: outlet=Scientific American, outlet
+A figure.png	bar	0	[mark 296.00 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=Scientific American, length = on_page / read of the track
+A figure.png	pct	0	100%	record/owner_disclosure_by_outlet.tsv: outlet=Scientific American, on_page / read, rounded
+A figure.png	count	0	32 of 32	record/owner_disclosure_by_outlet.tsv: outlet=Scientific American, on_page, read (bar_label)
+A figure.png	name	1	TechCrunch	record/owner_disclosure_by_outlet.tsv: outlet=TechCrunch, outlet
+A figure.png	bar	1	[mark 296.00 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=TechCrunch, length = on_page / read of the track
+A figure.png	pct	1	100%	record/owner_disclosure_by_outlet.tsv: outlet=TechCrunch, on_page / read, rounded
+A figure.png	count	1	32 of 32	record/owner_disclosure_by_outlet.tsv: outlet=TechCrunch, on_page, read (bar_label)
+A figure.png	name	2	Los Angeles Times	record/owner_disclosure_by_outlet.tsv: outlet=Los Angeles Times, outlet
+A figure.png	bar	2	[mark 290.30 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=Los Angeles Times, length = on_page / read of the track
+A figure.png	pct	2	98%	record/owner_disclosure_by_outlet.tsv: outlet=Los Angeles Times, on_page / read, rounded
+A figure.png	count	2	102 of 104	record/owner_disclosure_by_outlet.tsv: outlet=Los Angeles Times, on_page, read (bar_label)
+A figure.png	name	3	USA TODAY	record/owner_disclosure_by_outlet.tsv: outlet=USA TODAY, outlet
+A figure.png	bar	3	[mark 223.30 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=USA TODAY, length = on_page / read of the track
+A figure.png	pct	3	75%	record/owner_disclosure_by_outlet.tsv: outlet=USA TODAY, on_page / read, rounded
+A figure.png	count	3	43 of 57	record/owner_disclosure_by_outlet.tsv: outlet=USA TODAY, on_page, read (bar_label)
+A figure.png	name	4	The Dispatch	record/owner_disclosure_by_outlet.tsv: outlet=The Dispatch, outlet
+A figure.png	bar	4	[mark 152.22 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=The Dispatch, length = on_page / read of the track
+A figure.png	pct	4	51%	record/owner_disclosure_by_outlet.tsv: outlet=The Dispatch, on_page / read, rounded
+A figure.png	count	4	18 of 35	record/owner_disclosure_by_outlet.tsv: outlet=The Dispatch, on_page, read (bar_label)
+A figure.png	name	5	The Verge	record/owner_disclosure_by_outlet.tsv: outlet=The Verge, outlet
+A figure.png	bar	5	[mark 149.44 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=The Verge, length = on_page / read of the track
+A figure.png	ext	5	[mark 72.91 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=The Verge, starts at the bar's end; length = one_click / read
+A figure.png	pct	5	50%	record/owner_disclosure_by_outlet.tsv: outlet=The Verge, on_page / read, rounded
+A figure.png	count	5	207 of 410	record/owner_disclosure_by_outlet.tsv: outlet=The Verge, on_page, read (bar_label)
+A figure.png	extlab	5	+101 more only in a box that opens from the byline (not counted)	record/owner_disclosure_by_outlet.tsv: outlet=The Verge, one_click; words.json:one_click_label
+A figure.png	name	6	Understanding AI	record/owner_disclosure_by_outlet.tsv: outlet=Understanding AI, outlet
+A figure.png	bar	6	[mark 23.67 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=Understanding AI, length = on_page / read of the track
+A figure.png	pct	6	8%	record/owner_disclosure_by_outlet.tsv: outlet=Understanding AI, on_page / read, rounded
+A figure.png	count	6	2 of 25	record/owner_disclosure_by_outlet.tsv: outlet=Understanding AI, on_page, read (bar_label)
+A figure.png	name	7	Platformer	record/owner_disclosure_by_outlet.tsv: outlet=Platformer, outlet
+A figure.png	bar	7	[mark 4.28 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=Platformer, length = on_page / read of the track
+A figure.png	pct	7	1%	record/owner_disclosure_by_outlet.tsv: outlet=Platformer, on_page / read, rounded
+A figure.png	count	7	1 of 69	record/owner_disclosure_by_outlet.tsv: outlet=Platformer, on_page, read (bar_label)
+A figure.png	rownote	7	The 1: an issue in which the hosts thank a podcast's funders, Tarbell among them; not a fellowship credit.	record/words.json:row_notes (Platformer); record/owner_disclosure_by_outlet.tsv: outlet=Platformer, where
+A figure.png	name	8	MIT Technology Review	record/owner_disclosure_by_outlet.tsv: outlet=MIT Technology Review, outlet
+A figure.png	bar	8	[mark 2.38 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=MIT Technology Review, length = on_page / read of the track
+A figure.png	pct	8	1%	record/owner_disclosure_by_outlet.tsv: outlet=MIT Technology Review, on_page / read, rounded
+A figure.png	count	8	1 of 124	record/owner_disclosure_by_outlet.tsv: outlet=MIT Technology Review, on_page, read (bar_label)
+A figure.png	name	9	TIME	record/owner_disclosure_by_outlet.tsv: outlet=TIME, outlet
+A figure.png	bar	9	[mark 0.00 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=TIME, length = on_page / read of the track
+A figure.png	pct	9	0%	record/owner_disclosure_by_outlet.tsv: outlet=TIME, on_page / read, rounded
+A figure.png	count	9	0 of 358	record/owner_disclosure_by_outlet.tsv: outlet=TIME, on_page, read (bar_label)
+A figure.png	name	10	The Guardian	record/owner_disclosure_by_outlet.tsv: outlet=The Guardian, outlet
+A figure.png	bar	10	[mark 0.00 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=The Guardian, length = on_page / read of the track
+A figure.png	pct	10	0%	record/owner_disclosure_by_outlet.tsv: outlet=The Guardian, on_page / read, rounded
+A figure.png	count	10	0 of 124	record/owner_disclosure_by_outlet.tsv: outlet=The Guardian, on_page, read (bar_label)
+A figure.png	name	11	CNBC	record/owner_disclosure_by_outlet.tsv: outlet=CNBC, outlet
+A figure.png	bar	11	[mark 0.00 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=CNBC, length = on_page / read of the track
+A figure.png	pct	11	0%	record/owner_disclosure_by_outlet.tsv: outlet=CNBC, on_page / read, rounded
+A figure.png	count	11	0 of 29	record/owner_disclosure_by_outlet.tsv: outlet=CNBC, on_page, read (bar_label)
+A figure.png	name	12	Fortune	record/owner_disclosure_by_outlet.tsv: outlet=Fortune, outlet
+A figure.png	bar	12	[mark 0.00 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=Fortune, length = on_page / read of the track
+A figure.png	pct	12	0%	record/owner_disclosure_by_outlet.tsv: outlet=Fortune, on_page / read, rounded
+A figure.png	count	12	0 of 27	record/owner_disclosure_by_outlet.tsv: outlet=Fortune, on_page, read (bar_label)
+A figure.png	caution		TIME: 213 of the 358 are by 2023 fellows, from before any copy of Tarbell's rule we hold; copies of three of its stories saved near publication also show no credit; some later fellows' author pages named Tarbell.	record/words.json:red_caution
+A figure.png	foot	0	Stories Tarbell fellows published during their fellowships, as pages stood in late 2026. Tarbell asks for a credit on the newsroom author page, and on a story only when a grant paid for it; the newsroom sets its page, so a low share is not by itself a breach.	record/words.json:foot_scope
+A figure.png	foot	1	Naming Tarbell means a reader sees it without clicking: an author box under the story, a closing line, an editor's note or the story text. A box that opens from the byline and a line only in the page code do not count.	record/words.json:foot_counted
+A figure.png	foot	2	No bar: the South China Morning Post (none seen in 280) and The Information (none seen in 158) could not be seen in full. Euractiv (86 stories): none readable.	record/words.json:foot_noread
+A figure.png	foot	3	No bar: The Fulcrum (26 of 28), Semafor (0 of 39) and Fast Company (0 of 31) were not the fellow's placement and are outside the comparison.	record/words.json:foot_notplaced
+A figure.png	foot	4	NBC News is left out: 3 of 109 as pages stood in late 2026, but archive copies of three of the fellow's stories, saved within five days of publication (October to December 2025), show Tarbell in the author box under the story; 27 of the fellow's 30 stories to December 5, 2025 carry that box.	record/words.json:held:NBC News
+A figure.png	foot	5	Drawn: 1,426 stories at 13 newsrooms where fellows were placed and 25 or more stories were read. A story by two fellows counts once for each.	record/words.json:foot_n; record/card_rows.tsv (sum of read, count of rows)
+B figure_owner_title.png	kicker		TARBELL FELLOWS' STORIES / BY NEWSROOM / LATE 2026	record/words.json:kicker
+B figure_owner_title.png	title		Share of Tarbell fellows' stories that name Tarbell where a reader sees it, by newsroom	record/words.json:title
+B figure_owner_title.png	box_num		0	record/owner_disclosure_by_outlet.tsv: outlet=TIME, on_page / read
+B figure_owner_title.png	box_of		of 358	record/owner_disclosure_by_outlet.tsv: outlet=TIME, on_page / read
+B figure_owner_title.png	box_label		TIME stories naming Tarbell where a reader sees it	record/words.json:box_label
+B figure_owner_title.png	name	0	Scientific American	record/owner_disclosure_by_outlet.tsv: outlet=Scientific American, outlet
+B figure_owner_title.png	bar	0	[mark 296.00 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=Scientific American, length = on_page / read of the track
+B figure_owner_title.png	pct	0	100%	record/owner_disclosure_by_outlet.tsv: outlet=Scientific American, on_page / read, rounded
+B figure_owner_title.png	count	0	32 of 32	record/owner_disclosure_by_outlet.tsv: outlet=Scientific American, on_page, read (bar_label)
+B figure_owner_title.png	name	1	TechCrunch	record/owner_disclosure_by_outlet.tsv: outlet=TechCrunch, outlet
+B figure_owner_title.png	bar	1	[mark 296.00 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=TechCrunch, length = on_page / read of the track
+B figure_owner_title.png	pct	1	100%	record/owner_disclosure_by_outlet.tsv: outlet=TechCrunch, on_page / read, rounded
+B figure_owner_title.png	count	1	32 of 32	record/owner_disclosure_by_outlet.tsv: outlet=TechCrunch, on_page, read (bar_label)
+B figure_owner_title.png	name	2	Los Angeles Times	record/owner_disclosure_by_outlet.tsv: outlet=Los Angeles Times, outlet
+B figure_owner_title.png	bar	2	[mark 290.30 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=Los Angeles Times, length = on_page / read of the track
+B figure_owner_title.png	pct	2	98%	record/owner_disclosure_by_outlet.tsv: outlet=Los Angeles Times, on_page / read, rounded
+B figure_owner_title.png	count	2	102 of 104	record/owner_disclosure_by_outlet.tsv: outlet=Los Angeles Times, on_page, read (bar_label)
+B figure_owner_title.png	name	3	USA TODAY	record/owner_disclosure_by_outlet.tsv: outlet=USA TODAY, outlet
+B figure_owner_title.png	bar	3	[mark 223.30 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=USA TODAY, length = on_page / read of the track
+B figure_owner_title.png	pct	3	75%	record/owner_disclosure_by_outlet.tsv: outlet=USA TODAY, on_page / read, rounded
+B figure_owner_title.png	count	3	43 of 57	record/owner_disclosure_by_outlet.tsv: outlet=USA TODAY, on_page, read (bar_label)
+B figure_owner_title.png	name	4	The Dispatch	record/owner_disclosure_by_outlet.tsv: outlet=The Dispatch, outlet
+B figure_owner_title.png	bar	4	[mark 152.22 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=The Dispatch, length = on_page / read of the track
+B figure_owner_title.png	pct	4	51%	record/owner_disclosure_by_outlet.tsv: outlet=The Dispatch, on_page / read, rounded
+B figure_owner_title.png	count	4	18 of 35	record/owner_disclosure_by_outlet.tsv: outlet=The Dispatch, on_page, read (bar_label)
+B figure_owner_title.png	name	5	The Verge	record/owner_disclosure_by_outlet.tsv: outlet=The Verge, outlet
+B figure_owner_title.png	bar	5	[mark 149.44 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=The Verge, length = on_page / read of the track
+B figure_owner_title.png	ext	5	[mark 72.91 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=The Verge, starts at the bar's end; length = one_click / read
+B figure_owner_title.png	pct	5	50%	record/owner_disclosure_by_outlet.tsv: outlet=The Verge, on_page / read, rounded
+B figure_owner_title.png	count	5	207 of 410	record/owner_disclosure_by_outlet.tsv: outlet=The Verge, on_page, read (bar_label)
+B figure_owner_title.png	extlab	5	+101 more only in a box that opens from the byline (not counted)	record/owner_disclosure_by_outlet.tsv: outlet=The Verge, one_click; words.json:one_click_label
+B figure_owner_title.png	name	6	Understanding AI	record/owner_disclosure_by_outlet.tsv: outlet=Understanding AI, outlet
+B figure_owner_title.png	bar	6	[mark 23.67 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=Understanding AI, length = on_page / read of the track
+B figure_owner_title.png	pct	6	8%	record/owner_disclosure_by_outlet.tsv: outlet=Understanding AI, on_page / read, rounded
+B figure_owner_title.png	count	6	2 of 25	record/owner_disclosure_by_outlet.tsv: outlet=Understanding AI, on_page, read (bar_label)
+B figure_owner_title.png	name	7	Platformer	record/owner_disclosure_by_outlet.tsv: outlet=Platformer, outlet
+B figure_owner_title.png	bar	7	[mark 4.28 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=Platformer, length = on_page / read of the track
+B figure_owner_title.png	pct	7	1%	record/owner_disclosure_by_outlet.tsv: outlet=Platformer, on_page / read, rounded
+B figure_owner_title.png	count	7	1 of 69	record/owner_disclosure_by_outlet.tsv: outlet=Platformer, on_page, read (bar_label)
+B figure_owner_title.png	rownote	7	The 1: an issue in which the hosts thank a podcast's funders, Tarbell among them; not a fellowship credit.	record/words.json:row_notes (Platformer); record/owner_disclosure_by_outlet.tsv: outlet=Platformer, where
+B figure_owner_title.png	name	8	MIT Technology Review	record/owner_disclosure_by_outlet.tsv: outlet=MIT Technology Review, outlet
+B figure_owner_title.png	bar	8	[mark 2.38 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=MIT Technology Review, length = on_page / read of the track
+B figure_owner_title.png	pct	8	1%	record/owner_disclosure_by_outlet.tsv: outlet=MIT Technology Review, on_page / read, rounded
+B figure_owner_title.png	count	8	1 of 124	record/owner_disclosure_by_outlet.tsv: outlet=MIT Technology Review, on_page, read (bar_label)
+B figure_owner_title.png	name	9	TIME	record/owner_disclosure_by_outlet.tsv: outlet=TIME, outlet
+B figure_owner_title.png	bar	9	[mark 0.00 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=TIME, length = on_page / read of the track
+B figure_owner_title.png	pct	9	0%	record/owner_disclosure_by_outlet.tsv: outlet=TIME, on_page / read, rounded
+B figure_owner_title.png	count	9	0 of 358	record/owner_disclosure_by_outlet.tsv: outlet=TIME, on_page, read (bar_label)
+B figure_owner_title.png	name	10	The Guardian	record/owner_disclosure_by_outlet.tsv: outlet=The Guardian, outlet
+B figure_owner_title.png	bar	10	[mark 0.00 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=The Guardian, length = on_page / read of the track
+B figure_owner_title.png	pct	10	0%	record/owner_disclosure_by_outlet.tsv: outlet=The Guardian, on_page / read, rounded
+B figure_owner_title.png	count	10	0 of 124	record/owner_disclosure_by_outlet.tsv: outlet=The Guardian, on_page, read (bar_label)
+B figure_owner_title.png	name	11	CNBC	record/owner_disclosure_by_outlet.tsv: outlet=CNBC, outlet
+B figure_owner_title.png	bar	11	[mark 0.00 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=CNBC, length = on_page / read of the track
+B figure_owner_title.png	pct	11	0%	record/owner_disclosure_by_outlet.tsv: outlet=CNBC, on_page / read, rounded
+B figure_owner_title.png	count	11	0 of 29	record/owner_disclosure_by_outlet.tsv: outlet=CNBC, on_page, read (bar_label)
+B figure_owner_title.png	name	12	Fortune	record/owner_disclosure_by_outlet.tsv: outlet=Fortune, outlet
+B figure_owner_title.png	bar	12	[mark 0.00 of 296.00 css px]	record/owner_disclosure_by_outlet.tsv: outlet=Fortune, length = on_page / read of the track
+B figure_owner_title.png	pct	12	0%	record/owner_disclosure_by_outlet.tsv: outlet=Fortune, on_page / read, rounded
+B figure_owner_title.png	count	12	0 of 27	record/owner_disclosure_by_outlet.tsv: outlet=Fortune, on_page, read (bar_label)
+B figure_owner_title.png	caution		TIME: 213 of the 358 are by 2023 fellows, from before any copy of Tarbell's rule we hold; copies of three of its stories saved near publication also show no credit; some later fellows' author pages named Tarbell.	record/words.json:red_caution
+B figure_owner_title.png	foot	0	Stories Tarbell fellows published during their fellowships, as pages stood in late 2026. Tarbell asks for a credit on the newsroom author page, and on a story only when a grant paid for it; the newsroom sets its page, so a low share is not by itself a breach.	record/words.json:foot_scope
+B figure_owner_title.png	foot	1	Naming Tarbell means a reader sees it without clicking: an author box under the story, a closing line, an editor's note or the story text. A box that opens from the byline and a line only in the page code do not count.	record/words.json:foot_counted
+B figure_owner_title.png	foot	2	No bar: the South China Morning Post (none seen in 280) and The Information (none seen in 158) could not be seen in full. Euractiv (86 stories): none readable.	record/words.json:foot_noread
+B figure_owner_title.png	foot	3	No bar: The Fulcrum (26 of 28), Semafor (0 of 39) and Fast Company (0 of 31) were not the fellow's placement and are outside the comparison.	record/words.json:foot_notplaced
+B figure_owner_title.png	foot	4	NBC News is left out: 3 of 109 as pages stood in late 2026, but archive copies of three of the fellow's stories, saved within five days of publication (October to December 2025), show Tarbell in the author box under the story; 27 of the fellow's 30 stories to December 5, 2025 carry that box.	record/words.json:held:NBC News
+B figure_owner_title.png	foot	5	Drawn: 1,426 stories at 13 newsrooms where fellows were placed and 25 or more stories were read. A story by two fellows counts once for each.	record/words.json:foot_n; record/card_rows.tsv (sum of read, count of rows)
