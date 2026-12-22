@@ -1,0 +1,13 @@
+source_id	what	address	sha256_of_the_copy_read_on_dec_22_2026
+S1	The Dispatch, its own list of articles with the tag Artificial Intelligence, Dec. 22, 2025 to Dec. 21, 2026	https://thedispatch.com/wp-json/wp/v2/posts?tags=106219&per_page=100&after=2025-12-22T00:00:00&before=2026-12-22T00:00:00	4e1198915603cac1d72910ba08b9e06277563f8e02a317b7bb71920e9082bcb2
+S2	The Dispatch, its own list of articles with the tag Nvidia	https://thedispatch.com/wp-json/wp/v2/posts?tags=109046&per_page=100	f9e150aba8c913baddca7a7262b7d2e1ab9c66e7c7bb6497f7510360f46a6a2d
+S3	The Dispatch, its own list of newsletters with the tag Artificial Intelligence, the same twelve months	https://thedispatch.com/wp-json/wp/v2/newsletters?tags=106219&per_page=100&after=2025-12-22T00:00:00&before=2026-12-22T00:00:00	48589468601c1408b0623f50be12d956a965fc6f530cc7b75870773cbd5688fe
+S4	The Dispatch, its own list of newsletters with the tag Nvidia, the same twelve months	https://thedispatch.com/wp-json/wp/v2/newsletters?tags=109046&per_page=100&after=2025-12-22T00:00:00&before=2026-12-22T00:00:00	008cb0821bf308ca7965e7a6cbdab5f2b84376e5349f18b3d8867250e7848fe2
+S5	The Dispatch, About page	https://thedispatch.com/about/	21d15c50615c0d3f9a888b1875c7dedb0f23171976138f76b4310b6faf91f974
+S6	Tarbell Center for AI Journalism, fellows	https://www.tarbellcenter.org/fellows	fa6d1de1b53e7fb57055db56459a96d02de5d5c0b9848df3a24d0183980aca9f
+S7	Tarbell Center for AI Journalism, the fellowship	https://www.tarbellcenter.org/fellowship	e2310e7dd7c2b9fae58346aacc6ade06439ced58b043f59ee655b755783c62ba
+S8	The Dispatch, Jensen Huang's Alternate Reality, December 7, 2026	https://thedispatch.com/article/jensen-huangs-testimony-corporate-governance-nvidia	2ef79350f067f6217b745925c5092168fa81460dcee9054c23bd172ee4d496c8
+S9	The Dispatch, Jensen Huang's Return Will Cost Nvidia, November 24, 2026	https://thedispatch.com/article/jensen-huang-nvidia-reinstatement-business	68761d82664c2dc26d6274a0087b4bf63dafd9cb489fd5d86b1794d66a46b96c
+S10	The Dispatch, author page of Jonathan Gibson	https://thedispatch.com/author/jonathan-gibson/	4b75c7fa91d05c9612884fbda03c41f492bf7e590c4bfc518e4b6dfaf200480e
+S11	Tarbell Center for AI Journalism, Jonathan Gibson, with the list of the fellow's stories	https://www.tarbellcenter.org/team/jonathan-gibson	f5164eb8e456fa9fe18efe2a7f869ecc5a7e043c59842beb21cbfbbba593a78e
+S12	Tarbell Center for AI Journalism, Jack Kubinec, with the list of the fellow's stories	https://www.tarbellcenter.org/team/jack-kubinec	f51ad041bdef9c43dd7d075d29fb4c05f3a7290367b08b2b27805e77fa815923

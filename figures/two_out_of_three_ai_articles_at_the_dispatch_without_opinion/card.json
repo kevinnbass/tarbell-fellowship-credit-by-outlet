@@ -1,0 +1,210 @@
+{
+ "card": {
+  "after": [
+   "What the reader isn’t told there:",
+   "Coefficient Giving has committed $22.1 million to Tarbell."
+  ],
+  "cut": {
+   "caption": "What the reader is told under the current fellow’s articles",
+   "marks": [
+    [
+     4,
+     2,
+     2962,
+     142
+    ]
+   ],
+   "reads": "He is currently supported by the Tarbell Center for AI Journalism.",
+   "rows": [
+    [
+     0,
+     0,
+     2991,
+     145
+    ]
+   ]
+  },
+  "foot": [
+   "Articles with the magazine’s AI or Nvidia tag that it does not label opinion,",
+   "Dec. 22, 2025 to Dec. 21, 2026. Newsletters are not counted.",
+   "Fellows by Tarbell’s own list."
+  ],
+  "groups": [
+   {
+    "name": "",
+    "part": 28,
+    "said": [
+     "were written by",
+     "Tarbell fellows"
+    ],
+    "whole": 41
+   },
+   {
+    "name": "Nvidia, since November 10",
+    "part": 5,
+    "said": [],
+    "whole": 10
+   }
+  ],
+  "high": 3500,
+  "kind": "pages",
+  "row": 14,
+  "title": [
+   "AI articles at The Dispatch,",
+   "one year, without opinion pieces"
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1859,
+    257
+   ],
+   "text": "AI articles at The Dispatch,"
+  },
+  {
+   "box": [
+    130,
+    291,
+    2201,
+    423
+   ],
+   "text": "one year, without opinion pieces"
+  },
+  {
+   "box": [
+    130,
+    3318,
+    994,
+    3385
+   ],
+   "text": "Fellows by Tarbell’s own list."
+  },
+  {
+   "box": [
+    130,
+    3229,
+    2021,
+    3292
+   ],
+   "text": "Dec. 22, 2025 to Dec. 21, 2026. Newsletters are not counted."
+  },
+  {
+   "box": [
+    130,
+    3136,
+    2402,
+    3203
+   ],
+   "text": "Articles with the magazine’s AI or Nvidia tag that it does not label opinion,"
+  },
+  {
+   "box": [
+    130,
+    2952,
+    2367,
+    3050
+   ],
+   "text": "Coefficient Giving has committed $22.1 million to Tarbell."
+  },
+  {
+   "box": [
+    130,
+    2866,
+    1292,
+    2926
+   ],
+   "text": "What the reader isn’t told there:"
+  },
+  {
+   "box": [
+    130,
+    2530,
+    2219,
+    2590
+   ],
+   "text": "What the reader is told under the current fellow’s articles"
+  },
+  {
+   "box": [
+    130,
+    568,
+    2162,
+    952
+   ],
+   "text": "28 of 41"
+  },
+  {
+   "box": [
+    130,
+    1012,
+    1978,
+    1136
+   ],
+   "text": "were written by Tarbell fellows"
+  },
+  {
+   "box": [
+    130,
+    2039,
+    1243,
+    2122
+   ],
+   "text": "Nvidia, since November 10"
+  },
+  {
+   "box": [
+    130,
+    2193,
+    812,
+    2345
+   ],
+   "text": "5 of 10"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    2630,
+    2869,
+    2806
+   ],
+   "name": "the cut"
+  },
+  {
+   "box": [
+    130,
+    1216,
+    2870,
+    1900
+   ],
+   "down": 244,
+   "name": "the count",
+   "part": 28,
+   "row": 14,
+   "sheet": 151,
+   "step": 199.14285714285714,
+   "whole": 41
+  },
+  {
+   "box": [
+    927,
+    2166,
+    2870,
+    2362
+   ],
+   "down": 244,
+   "name": "Nvidia, since November 10",
+   "part": 5,
+   "row": 14,
+   "sheet": 151,
+   "step": 199.14285714285714,
+   "whole": 10
+  }
+ ],
+ "size": 1
+}

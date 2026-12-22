@@ -1,7 +1,8 @@
-# Tarbell fellowship credit, by newsroom
+# Tarbell fellows in the newsrooms: how much they write on AI, and where a reader sees the name
 
-Where stories by Tarbell Center for AI Journalism fellows name Tarbell where a reader sees it, newsroom by newsroom, as story pages stood in late 2026.
+Two counts. How many of The Dispatch's articles on AI, opinion left out, come from fellows of the Tarbell Center for AI Journalism. And where stories by Tarbell Center for AI Journalism fellows name Tarbell where a reader sees it, newsroom by newsroom, as story pages stood in late 2026.
 
+- [Without its opinion pieces, two out of three AI articles at The Dispatch were written by a Tarbell fellow](figures/two_out_of_three_ai_articles_at_the_dispatch_without_opinion/): 28 of 41 in twelve months to December 21, 2026, by the magazine's own labels and by Tarbell's own list of its fellows' stories. On Nvidia it is 5 of 10 since November 10. Every article with date, byline and address. Read its [LIMITS.md](figures/two_out_of_three_ai_articles_at_the_dispatch_without_opinion/LIMITS.md) first, newsletters are not in the share.
 - [TD1. Tarbell named where a reader sees it, by newsroom](TD1-tarbell-named-on-the-story-page-by-outlet/): the chart in two versions, the table behind every bar, the build and its checks. Read its [LIMITS.md](TD1-tarbell-named-on-the-story-page-by-outlet/LIMITS.md) first.
 
-Tarbell asks for a credit on the newsroom author page, and on a story only when a grant paid for it; the newsroom sets its page, so a low share is not by itself a breach. The count is of story pages, not author pages, and makes no finding against any writer. No person is named.
+Tarbell asks for a credit on the newsroom author page, and on a story only when a grant paid for it; the newsroom sets its page, so a low share is not by itself a breach. The count in TD1 is of story pages, not author pages, and makes no finding against any writer. TD1 names no person. The page on The Dispatch prints the bylines as the magazine prints them, and makes no finding against any writer either.

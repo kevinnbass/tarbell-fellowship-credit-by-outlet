@@ -1,0 +1,49 @@
+{
+ "card": {
+  "title": [
+   "AI articles at The Dispatch,",
+   "one year, without opinion pieces"
+  ],
+  "cut": "What the reader is told under the current fellow's articles",
+  "reads": "He is currently supported by the Tarbell Center for AI Journalism.",
+  "foot": [
+   "Articles with the magazine's AI or Nvidia tag that it does not label opinion,",
+   "Dec. 22, 2025 to Dec. 21, 2026. Newsletters are not counted.",
+   "Fellows by Tarbell's own list."
+  ]
+ },
+ "picture": {
+  "kind": "pages",
+  "table": "counts",
+  "tables": [
+   "counts"
+  ],
+  "part": "on_tarbells_list_of_its_fellows_stories",
+  "whole": "all",
+  "row": 14,
+  "high": 3500,
+  "groups": [
+   {
+    "where": {
+     "tag": "AI",
+     "kind": "not labelled opinion"
+    },
+    "said": [
+     "were written by",
+     "Tarbell fellows"
+    ]
+   },
+   {
+    "where": {
+     "tag": "Nvidia",
+     "kind": "not labelled opinion"
+    },
+    "name": "Nvidia, since November 10"
+   }
+  ],
+  "after": [
+   "What the reader isn't told there:",
+   "Coefficient Giving has committed $22.1 million to Tarbell."
+  ]
+ }
+}

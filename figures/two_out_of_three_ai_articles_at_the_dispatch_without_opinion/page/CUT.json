@@ -1,0 +1,33 @@
+{
+ "sha256": "854e8501b1822a4d895fc98b67a0d9156fbc40f92638aa4d74a2058276b48874",
+ "document": "The Dispatch, the note on the author under an article of December 7, 2026",
+ "box": [
+  406,
+  6029,
+  3397,
+  6126
+ ],
+ "pad": 24,
+ "words": "He is currently supported by the Tarbell Center for AI Journalism.",
+ "marked_words": "He is currently supported by the Tarbell Center for AI Journalism.",
+ "marks": [
+  [
+   4,
+   2,
+   2962,
+   142
+  ]
+ ],
+ "address": "https://thedispatch.com/article/jensen-huangs-testimony-corporate-governance-nvidia",
+ "page_sha256": "2ef79350f067f6217b745925c5092168fa81460dcee9054c23bd172ee4d496c8",
+ "seen": "2026-12-22T20:16:47Z",
+ "how": "Whole words of one line, as an ordinary browser 580 points wide showed the page on December 22, 2026, with blank paper above and below, nothing set anew.",
+ "rows": [
+  [
+   0,
+   0,
+   2991,
+   145
+  ]
+ ]
+}
