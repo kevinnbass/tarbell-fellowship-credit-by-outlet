@@ -7,7 +7,7 @@ In the owner's words (the owner's reply to the desk, the owner's README and the 
 - A credit may have been added or dropped since publication: The Dispatch showed at least 14 more before this autumn. The card reads pages as they stood in late 2026.
 
 - Tarbell asks fellows to name it on their newsroom author page, and on a story only when a grant paid for the writing (the owner's README, in its independent reader's wording). So a low number is not by itself a breach, and most author pages met that rule where dated copies exist.
-- Sites that print an author box under each story show the credit.
+- Some sites that print an author box under each story show the credit there, The Verge among them. Fortune prints one and does not name Tarbell, and NBC News's box no longer does. Corrected on Dec. 23, 2026: the sentence said that all such sites show the credit.
 - Most stories at the eight outlets with 3 or fewer on the page (the South China Morning Post and The Information aside) are by former fellows.
 - Pages were read as they stood in late 2026: 100 opened in a real browser on December 17, 2026, the rest from saved copies.
 - A count cannot say why.
